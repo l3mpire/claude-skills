@@ -1,0 +1,14 @@
+{
+  "name": "lemlist-skills",
+  "owner": {
+    "name": "lemlist"
+  },
+  "description": "GTM, outbound, and revenue-ops skills for Claude Code, packaged as an installable plugin.",
+  "plugins": [
+    {
+      "name": "lemlist-skills",
+      "source": "./",
+      "description": "GTM, outbound, and revenue-ops skills for Claude Code — ICP definition, list building, copywriting, campaign design, CRM hygiene, and more."
+    }
+  ]
+}
